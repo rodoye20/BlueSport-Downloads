@@ -1,79 +1,75 @@
 
 <div align="center">
 
-# BLUESPORT
+<img src="https://rodoye.com/logo.png" width="110" alt="RodoYe Logo">
 
-### OFFICIAL RELEASES
+# RODOYE
 
-**A RodoYe Product**
+### BLUE SPORT
+**البوابة الرسمية لإصدارات التطبيق**
 
-[Latest Release](https://github.com/rodoye20/BlueSport-Releases/releases/latest) · [All Versions](https://github.com/rodoye20/BlueSport-Releases/releases)
+[تحميل التطبيق](https://github.com/rodoye20/BlueSport-Releases/releases/latest) · [جميع الإصدارات](https://github.com/rodoye20/BlueSport-Releases/releases)
 
----
+<br>
 
-**RODOYE**
-*Technology. Simplicity. Performance.*
+<img src="https://img.shields.io/badge/Publisher-RodoYe-161616?style=flat-square" alt="Publisher">
+<img src="https://img.shields.io/badge/Platform-Android-161616?style=flat-square" alt="Platform">
+<img src="https://img.shields.io/badge/Version-1.0.0-161616?style=flat-square" alt="Version">
 
 </div>
 
 ---
 
-## About Blue Sport
+## عن التطبيق
 
-Blue Sport is an Android application developed under the **RodoYe** ecosystem, designed to deliver a focused sports streaming experience through a clean and modern interface.
+**Blue Sport** هو تطبيق رياضي لنظام Android، يهدف إلى توفير تجربة مشاهدة رياضية مباشرة من خلال واجهة عصرية تجمع بين البساطة والتنظيم وسهولة الاستخدام.
 
-This repository serves as the official distribution hub for Blue Sport application releases and installation packages.
+تم تطوير التطبيق ضمن منظومة **RodoYe**، مع الاهتمام بتقديم تجربة استخدام عملية وهوية بصرية متناسقة.
 
-## Downloads
+## تحميل التطبيق
 
-Get the latest version of Blue Sport:
+<div align="center">
 
-**[Download Blue Sport](https://github.com/rodoye20/BlueSport-Releases/releases/latest)**
+### Blue Sport 1.0.0
 
-All published versions and their installation files are available in the Releases section.
+**الإصدار الرسمي**
 
-## Installation
+[⬇ تحميل Blue Sport APK](https://github.com/rodoye20/BlueSport-Releases/releases/download/v1.0.0/BlueSport_V1.0.0.apk)
 
-1. Open the latest release.
-2. Download the `.apk` installation file.
-3. Open the downloaded file on your Android device.
-4. Allow installation from the selected source if Android requests permission.
-5. Complete the installation.
+</div>
 
-## Release Information
+## التثبيت
 
-| Item | Details |
-|---|---|
-| Application | Blue Sport |
-| Publisher | RodoYe |
-| Platform | Android |
-| Package format | APK |
-| Distribution | GitHub Releases |
-| Current version | 1.0.0 |
+1. حمّل ملف APK من رابط التحميل الرسمي.
+2. افتح الملف على جهاز Android.
+3. اسمح بالتثبيت من هذا المصدر إذا طلب النظام ذلك.
+4. أكمل عملية التثبيت.
 
-## Release Policy
+## الإصدارات والتحديثات
 
-- Official builds are published through GitHub Releases.
-- Each version has its own release entry.
-- Previous versions remain available when published.
-- Release notes provide information about changes and updates.
+تُنشر ملفات التطبيق وتحديثاته عبر صفحة GitHub Releases.
 
-## RodoYe
+[استعراض جميع الإصدارات والتحديثات](https://github.com/rodoye20/BlueSport-Releases/releases)
 
-Blue Sport is part of the **RodoYe** technology ecosystem.
-
-RodoYe focuses on developing digital products with an emphasis on simplicity, functionality, and a consistent product identity.
-
-**Website:** https://rodoye.com
-
----
+## الهوية والتطوير
 
 <div align="center">
 
 **RODOYE**
 
-© 2026 RodoYe. All rights reserved.
+*نبني تجارب رقمية بهوية واضحة.*
 
-*Official Blue Sport Distribution Repository.*
+[الموقع الرسمي](https://rodoye.com)
+
+</div>
+
+---
+
+<div align="center">
+
+© 2026 **RodoYe**  
+جميع الحقوق محفوظة.
+
+**BLUE SPORT · ANOTHER RODOYE PRODUCT**
 
 </div>
