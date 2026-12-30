@@ -1,50 +1,51 @@
 BLUE SPORT
 
 <p align="center">
-  <img src="./rodoye.svg" width="90" alt="RODOYE">
-  <br>
-  **BY RODOYE**
+  <img src="./rodoye.svg" width="110" alt="RODOYE Logo">
 </p><p align="center">
-  Sports Streaming Application for Android & Android TV.
+  **A Sports Streaming Application**
+  <br>
+  Developed by <strong>RODOYE</strong>
+</p><p align="center">
+  <a href="https://rodoye.com/">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://t.me/RodoYD">Telegram</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/rodoye20/BlueSport-Downloads/releases">Download</a>
 </p>---
 
-About
+Overview
 
-Blue Sport is a sports streaming application designed for Android devices and Android TV.
+Blue Sport is an Android application for watching live sports channels, designed for both smartphones and Android TV.
 
-A simple and organized experience for accessing live sports channels.
-
-Features
-
-- Live sports channels.
-- Clean and simple interface.
-- Android support.
-- Android TV support.
-- Optimized navigation for different screen sizes.
+Built to provide a straightforward viewing experience through a clean and focused interface.
 
 Platforms
 
-Platform| Support
+Platform| Availability
 Android| Supported
 Android TV| Supported
 
 Download
 
-Get the latest release:
-
-"Download Blue Sport" (https://github.com/rodoye20/BlueSport-Downloads/releases)
-
-Official Links
-
-- Website: https://rodoye.com/
-- Telegram: https://t.me/RodoYD
-
----
+Get the latest available version of Blue Sport:
 
 <p align="center">
-  **BLUE SPORT**
+  <a href="https://github.com/rodoye20/BlueSport-Downloads/releases">
+    **View All Releases**
+  </a>
+</p>Project
+
+Blue Sport is part of the RODOYE ecosystem.
+
+<p align="center">
+  <img src="./rodoye.svg" width="48" alt="RODOYE">
   <br>
-  A RODOYE Project
-  <br><br>
+  **RODOYE**
+  <br>
+  <sub>Technology. Designed with purpose.</sub>
+</p>---
+
+<p align="center">
   © RODOYE. All rights reserved.
 </p>
